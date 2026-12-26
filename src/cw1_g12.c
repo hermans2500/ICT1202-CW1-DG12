@@ -2,7 +2,7 @@
 
 /* ICT 1202 Coursework One - Day Group 12, Case 32 Version B */
 
-// Constants for package prices, included guests, extra guest rate and decoration fee
+/* Adding constants */
 #define BRONZE_PRICE 1500000
 #define SILVER_PRICE 2800000
 #define GOLD_PRICE 4500000
@@ -14,12 +14,65 @@
 
 int main(void)
 {
+    int package, guests, decoration;
+    int package_price, included_guests;
+    char *package_name;
+    int extra_Guests, extra_Charge;
 
-    // Display booking slip heading
+
+    /* Display booking slip heading */
     printf("========================================\n");
     printf("       EVENT AND VENUE HIRE SLIP\n");
     printf("       Day Group 12 - Case 32B\n");
     printf("========================================\n");
 
+    /* Asking for user input */
+    printf("Select Package Category (1=Bronze, 2=Silver, 3=Gold): ");
+    if (scanf("%d", &package) !=1 || package < 1 || package > 3)
+    {
+        printf("Rejected: Package category must be 1, 2 or 3. \nNo slip printed.");
+        return 1;
+    }
+    printf("Enter Number of guests (1 to 500): ");
+    if (scanf("%d", &guests) !=1 || guests < 1 || guests > 500)
+    {
+        printf("Rejected: Number of guests must be a whole number from 1 to 500. \nNo slip printed.");
+        return 1;
+    }
+    printf("Accept Decoration add-on (1=Yes, 0=No): ");
+    if (scanf("%d", &decoration) !=1 || (decoration != 0 && decoration != 1))
+    {
+        printf("Rejected: Decoration add-on must be 1 or 0. \nNo slip is printed.");
+        return 1;
+    }
+    
+    /*Conditional analysis of user input for packages*/
+    if (package == 1)
+    {
+        package_name = "Bronze";
+        package_price = BRONZE_PRICE;
+        included_guests = BRONZE_GUESTS;
+    }
+    else if (package == 2)
+    {
+        package_name = "Silver";
+        package_price = SILVER_PRICE;
+        included_guests = SILVER_GUESTS;
+    }
+    else 
+    {
+        package_name = "Gold";
+        package_price = GOLD_PRICE;
+        included_guests = GOLD_GUESTS;
+    }
+    
+    /*Calculate extra guests and extra charges*/
+    if (guests > included_guests)
+    {
+        extra_Guests = guests - included_guests;
+        extra_Charge = extra_Guests * EXTRA_GUEST_RATE;
+    }
+    
+     
     return 0;
 }
