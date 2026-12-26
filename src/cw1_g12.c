@@ -15,6 +15,10 @@
 int main(void)
 {
     int package, guests, decoration;
+    int package_price, included_guests;
+    char *package_name;
+
+
 
     /* Display booking slip heading */
     printf("========================================\n");
@@ -41,7 +45,26 @@ int main(void)
         printf("Rejected: Decoration add-on must be 1 or 0. \nNo slip is printed.");
         return 1;
     }
-
-
+    
+    /*Conditional analysis of user input for packages*/
+    if (package == 1)
+    {
+        package_name = "Bronze";
+        package_price = BRONZE_PRICE;
+        included_guests = BRONZE_GUESTS;
+    }
+    else if (package == 2)
+    {
+        package_name = "Silver";
+        package_price = SILVER_PRICE;
+        included_guests = SILVER_GUESTS;
+    }
+    else 
+    {
+        package_name = "Gold";
+        package_price = GOLD_PRICE;
+        included_guests = GOLD_GUESTS;
+    }
+    
     return 0;
 }
