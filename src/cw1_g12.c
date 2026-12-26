@@ -17,15 +17,9 @@ int main(void)
     int package, guests, decoration;
     int package_price, included_guests;
     char *package_name;
-<<<<<<< HEAD
-    int extra_Guests, extra_Charge;
+    int extra_guests, extra_charge;
+    int decoration_charge, total;
 
-
-=======
-
-
-
->>>>>>> b255c5ff923e14d24fa15563cf666871a82a1748
     /* Display booking slip heading */
     printf("========================================\n");
     printf("       EVENT AND VENUE HIRE SLIP\n");
@@ -51,7 +45,7 @@ int main(void)
         printf("Rejected: Decoration add-on must be 1 or 0. \nNo slip is printed.");
         return 1;
     }
-    
+
     /*Conditional analysis of user input for packages*/
     if (package == 1)
     {
@@ -65,23 +59,26 @@ int main(void)
         package_price = SILVER_PRICE;
         included_guests = SILVER_GUESTS;
     }
-    else 
+    else
     {
         package_name = "Gold";
         package_price = GOLD_PRICE;
         included_guests = GOLD_GUESTS;
     }
-    
-<<<<<<< HEAD
+
     /*Calculate extra guests and extra charges*/
     if (guests > included_guests)
     {
-        extra_Guests = guests - included_guests;
-        extra_Charge = extra_Guests * EXTRA_GUEST_RATE;
+        extra_guests = guests - included_guests;
+        extra_charge = extra_guests * EXTRA_GUEST_RATE;
     }
-    
-     
-=======
->>>>>>> b255c5ff923e14d24fa15563cf666871a82a1748
+
+    /*Gold already includes decoration, so no add-on fee is charged. */
+    /* Calculating decoration charge and total fee. */
+    if (decoration == 1 && package != 3)
+    {
+        decoration_charge = DECORATION_FEE;
+    }
+    total = decoration_charge + package_price + extra_charge;
     return 0;
 }
