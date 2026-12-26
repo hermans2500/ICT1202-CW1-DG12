@@ -17,9 +17,15 @@ int main(void)
     int package, guests, decoration;
     int package_price, included_guests;
     char *package_name;
+<<<<<<< HEAD
     int extra_Guests, extra_Charge;
 
 
+=======
+
+
+
+>>>>>>> b255c5ff923e14d24fa15563cf666871a82a1748
     /* Display booking slip heading */
     printf("========================================\n");
     printf("       EVENT AND VENUE HIRE SLIP\n");
@@ -66,6 +72,7 @@ int main(void)
         included_guests = GOLD_GUESTS;
     }
     
+<<<<<<< HEAD
     /*Calculate extra guests and extra charges*/
     if (guests > included_guests)
     {
@@ -74,5 +81,7 @@ int main(void)
     }
     
      
+=======
+>>>>>>> b255c5ff923e14d24fa15563cf666871a82a1748
     return 0;
 }
