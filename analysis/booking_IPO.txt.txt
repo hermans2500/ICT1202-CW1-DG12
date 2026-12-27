@@ -1,0 +1,29 @@
+PACKAGE BOOKING SYSTEM
+INPUT-PROCESS-OUTPUT (IPO)
+
+INPUT
+Package category (1, 2, or 3)
+Number of guests
+Decoration add-on (1 = Yes, 0 = No)
+All validated charges
+Invalid inputs (if any)
+
+PROCESS
+Validate package category (1 = Bronze, 2 = Silver, 3 = Gold) and retrieve its base price and included guest limit.
+Validate guest count (must be an integer and ≤ 500).
+Calculate: Extra guests = max(0, Number of guests − Package guest limit).
+Calculate: Extra guest charge = Extra guests × UGX 8,000.
+Validate input (must be 0 or 1).
+If Bronze or Silver: Decoration charge = Decoration add-on × UGX 500,000.
+If Gold: Decoration charge = 0 (free).
+Calculate: Total = Package price + Extra guest charge + Decoration charge.
+Reject transaction and suppress receipt/total generation.
+
+OUTPUT
+Package name and package price
+Extra guests and extra guest charge
+Decoration status and decoration charge
+Total amount payable (in UGX)
+Rejection message and reason
+
+Note: All monetary amounts are calculated and displayed in Uganda Shillings (UGX).
