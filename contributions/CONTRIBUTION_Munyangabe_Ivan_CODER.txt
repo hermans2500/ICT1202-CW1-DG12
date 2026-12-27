@@ -1,0 +1,20 @@
+Name   :   MUNYANGABE IVAN
+Reg.No :   VU-BSF-2607-0827-DAY
+Role   :   CODER
+Case   :   32 version B
+
+What I produced:
+                I coded package selection for Bronze, silver and Gold
+                I designed and printed the payment slip layout using printf
+                I tested Row 7 , Gold package with 500 guests and decoration, total UGX 6,1000,000
+                I added closing message "THANK YOU FOR BOOKING WITH US"
+
+My main commits: 166a3b952db3cfe8f07fedfbe5870e3af6c7d715
+                 957b49580b9f5328aa8cac511238e996bb534ff4
+                 0d787b0a763d190a77dbbec5225f1181f5a4c261
+                 9e81c1cb8e43239cf2632c4a17663f823e11ea24
+                 2a9f597d0a1d4f3536d6c8cf6127702ab3ef3f87
+ 
+
+
+
