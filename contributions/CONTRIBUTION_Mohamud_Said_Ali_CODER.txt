@@ -1,0 +1,13 @@
+Name:         MOHAMUD SAID ALI
+Reg. number:  VU-BCS-2607-5448-DAY
+Role:         CODER
+What I produced: 
+ 	- Adding constants for package prices, included guests, extra guest rates and decoration fees.
+	- Writing the Payment slip heading using printf().
+	- Writing the calculation for extra guests and extra guest charges using an if statement.
+
+My main commits :
+	- 2bb91835493e0fdd9f83b546ceadc9a6c6c8116a
+	- 25764e9ff01eaa20b4df8ae95e66c2f3d9836926
+	- 80157a577be2f498d7088fe5be8ff127514a801b
+

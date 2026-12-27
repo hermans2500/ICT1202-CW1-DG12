@@ -19,6 +19,11 @@ int main(void)
     char *package_name;
     int extra_guests, extra_charge;
     int decoration_charge, total;
+    int receipt_no = 1001, date = 27, month = 12, year = 2026;
+    int extra_Guests, extra_Charge;
+
+
+
 
     /* Display payment slip heading */
     printf("========================================\n");
@@ -65,13 +70,14 @@ int main(void)
         package_price = GOLD_PRICE;
         included_guests = GOLD_GUESTS;
     }
-
+    
     /*Calculate extra guests and extra charges*/
     if (guests > included_guests)
     {
         extra_guests = guests - included_guests;
         extra_charge = extra_guests * EXTRA_GUEST_RATE;
     }
+
 
     /*Gold already includes decoration, so no add-on fee is charged. */
     /* Calculating decoration charge and total fee. */
@@ -80,18 +86,24 @@ int main(void)
         decoration_charge = DECORATION_FEE;
     }
     total = decoration_charge + package_price + extra_charge;
+
     /*Display payment slip*/
     printf("\n============= PAYMENT SLIP ============\n");
+    printf("RECEIPT NO.:    %d\n", receipt_no);
+    printf("DATE:           %d/%d/%d\n", date, month, year);  /* Adding Extension of date and receipt number. */
+    printf("\n==========================================\n");
     printf("Group:                 12\n");
-    printf("Package:                %s\n", package_name);
-    printf("Number of guests:       %d guests\n", guests);
-    printf("Package price:          UGX %d\n", package_price);
-    printf("Extra guests:            %d guests\n", extra_guests);
-    printf("Extra charge:           UGX %d\n", extra_charge);
-    printf("Decoration charge:       UGX %d\n", decoration_charge);
+    printf("Package:               %s\n", package_name);
+    printf("Number of guests:      %d guests\n", guests);
+    printf("Package price:         UGX %d\n", package_price);
+    printf("Extra guests:          %d guests\n", extra_guests);
+    printf("Extra charge:          UGX %d\n", extra_charge);
+    printf("Decoration charge:     UGX %d\n", decoration_charge);
     printf("-----------------------------------------\n");
     printf("TOTAL TO PAY:            UGX %d\n", total);
     printf("=======================================\n");
+    printf("THANK YOU FOR BOOKING WITH US!\n");
+
 
     return 0;
 }
