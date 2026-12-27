@@ -17,11 +17,20 @@ int main(void)
     int package, guests, decoration;
     int package_price, included_guests;
     char *package_name;
+<<<<<<< HEAD
     int extra_guests, extra_charge;
     int decoration_charge, total;
     int receipt_no = 1001, date = 27, month = 12, year = 2026;
 
     /* Display payment slip heading */
+=======
+    int extra_Guests, extra_Charge;
+
+
+
+
+    /* Display booking slip heading */
+>>>>>>> 5db7200 (Row8_mohamud_said_ali.png)
     printf("========================================\n");
     printf("       EVENT AND VENUE HIRE SLIP\n");
     printf("       Day Group 12 - Case 32B\n");
@@ -66,13 +75,19 @@ int main(void)
         package_price = GOLD_PRICE;
         included_guests = GOLD_GUESTS;
     }
+<<<<<<< HEAD
 
+=======
+    
+    
+>>>>>>> 5db7200 (Row8_mohamud_said_ali.png)
     /*Calculate extra guests and extra charges*/
     if (guests > included_guests)
     {
         extra_guests = guests - included_guests;
         extra_charge = extra_guests * EXTRA_GUEST_RATE;
     }
+<<<<<<< HEAD
 
     /*Gold already includes decoration, so no add-on fee is charged. */
     /* Calculating decoration charge and total fee. */
@@ -99,5 +114,9 @@ int main(void)
     printf("=======================================\n");
     printf("THANK YOU FOR BOOKING WITH US!\n");
 
+=======
+    
+     
+>>>>>>> 5db7200 (Row8_mohamud_said_ali.png)
     return 0;
 }
