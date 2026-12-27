@@ -20,7 +20,7 @@ int main(void)
     int extra_guests, extra_charge;
     int decoration_charge, total;
 
-    /* Display booking slip heading */
+    /* Display payment slip heading */
     printf("========================================\n");
     printf("       EVENT AND VENUE HIRE SLIP\n");
     printf("       Day Group 12 - Case 32B\n");
@@ -80,5 +80,18 @@ int main(void)
         decoration_charge = DECORATION_FEE;
     }
     total = decoration_charge + package_price + extra_charge;
+    /*Display payment slip*/
+    printf("\n============= PAYMENT SLIP ============\n");
+    printf("Group:                 12\n");
+    printf("Package:                %s\n", package_name);
+    printf("Number of guests:       %d guests\n", guests);
+    printf("Package price:          UGX %d\n", package_price);
+    printf("Extra guests:            %d guests\n", extra_guests);
+    printf("Extra charge:           UGX %d\n", extra_charge);
+    printf("Decoration charge:       UGX %d\n", decoration_charge);
+    printf("-----------------------------------------\n");
+    printf("TOTAL TO PAY:            UGX %d\n", total);
+    printf("=======================================\n");
+
     return 0;
 }
