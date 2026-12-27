@@ -1,0 +1,13 @@
+Name:         WAFULA NICKSON
+Reg. number:  VU-BCS-2607-0837-DAY
+Role:         CODER
+What I produced: 
+ 	- The code for Asking User Input. (cw_g12.c)
+	- The calculation for Total Amount to be paid.
+	- The date and receipt no. Extension on our program.
+
+My main commits (short-commit ID's):
+	- 7565a7c   Add ask for user input
+	- eb9e99f   Add calculation for total fee
+	- a1f0f1d   Add Extension
+
