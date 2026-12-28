@@ -1,83 +1,50 @@
 ﻿START
-OUTPUT
-PROGRAM NAME: "Event and Venue Hire"
-GROUP NUMBER:  G12
-PACKAGE DETAILS;- Bronze=1, SILVER=2, GOLD=3
-INPUT
-IF 
-PACKAGE CATEGORY=1,
-PACKAGE NAME= Bronze
-PACKAGE PRICE= 1500000
-GUEST LIMIT= 100
-“INPUT VALIDATION=TRUE”
-ELSE
-IF 
-PACKAGE CATEGORY=2,
-PACKAGE NAME= SILVER
-PACKAGE PRICE= 2800000
-GUEST LIMIT= 200
-OUTPUT
-“INPUT VALIDATION=TRUE”
-ELSE
-IF 
-PACKAGE CATEGORY=3,
-PACKAGE NAME= GOLD
-PACKAGE PRICE= 4500000
-GUEST LIMIT= 300
-OUTPUT
-“INPUT VALIDATION=TRUE”
-ELSE 
-“INVALID PACKAGE CATEGORY= VALIDATION FALSE”
-END IF
-INPUT
-IF 
-NUMBER OF GUEST> 500
-OUTPUT
-“INVALID GUEST COUNT”
-END IF
-EXTRA GUESTS: NUMBER OF GUESTS – GUEST LIMIT
-INPUT
-IF
-EXTRA GUESTS<0
-OUTPUT
-EXTRA GUESTS = 0
-END IF
-EXTRA GUESTS CHARGE = EXTRA GUEST*8000
-INPUT
-IF 
-DECORATION=”0 OR 1”
-“DO YOU FEEL LIKE DECORARION IS NEEDED?”
-IF
-“1= YES”
-“0= NO”
-OUTPUT
-“VALIDATION=TRUE”
-ELSE
-“INVALID, DECORATION MUST BE 0 OR 1”
-IF
-PACKAGE CATEGORY=3
-OUTPUT
-DECORATION=0
-DECORATION CHARGE=Decoration * 500,000
-“VALIDATION=TRUE”
-END IF
-IF 
-TOTAL AMOUNT PAYABLE= PACKAGE price + EXTRA GUEST CHARGE + Decoration CHARGE
-OUTPUT
-“BOOKING RECEIPT”
-‘PACKAGE NAME”
-“NUMBER OF GUESTS”
-“EXTRA GUESTS”
-“EXTRA GUEST CHARGES”
-“DECORATION CHARGES”
-“TOTAL AMOUNT PAYABLE”
-“DEAR CUSTOMER THANK YOU FOR BOOKING WITH US”
+    OUTPUT "Event and Venue Hire - Group 12"
+    INPUT package category
+    IF package is not 1, 2 or 3 THEN
+        OUTPUT "Invalid package category. No slip is printed."
+        END
+    END IF
+
+    INPUT guests number
+    IF guests is less than 1 OR guests is greater than 500 THEN
+        OUTPUT "Invalid number of guests. No slip is printed."
+        END
+    END IF
+
+    INPUT decoration add-on decision
+    IF decoration add-on is not 0 or 1 THEN
+        OUTPUT "Invalid decoration answer. No slip is printed."
+        END
+    END IF
+
+    IF package category = 1 THEN
+        package_price = 1500000
+        included_guests = 100
+        package_name = "Bronze"
+    ELSE IF package category = 2 THEN
+        package_price = 2800000
+        included_guests = 200
+        package_name = "Silver"
+    ELSE
+        package_price = 4500000
+        included_guests = 300
+        package_name = "Gold"
+    END IF
+
+    IF guests > included_guests THEN
+        extra_guests = guests - included_guests
+    ELSE
+        extra_guests = 0
+    END IF
+    extra_charge = extra_guests * 8000
+
+    IF decoration = 1 AND package is not 3 THEN
+        decoration_charge = 500000
+    ELSE
+        decoration_charge = 0
+    END IF
+
+    total = package_price + extra_charge + decoration_charge
+    OUTPUT payment slip with all charges and total in UGX
 END
- 
-
-
-
-
-
-
-
