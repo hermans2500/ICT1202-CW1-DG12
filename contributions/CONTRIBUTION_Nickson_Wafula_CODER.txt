@@ -5,9 +5,11 @@ What I produced:
  	- The code for Asking User Input. (cw_g12.c)
 	- The calculation for Total Amount to be paid.
 	- The date and receipt no. Extension on our program.
+	- The correction of the pseudocode text.
 
 My main commits (short-commit ID's):
 	- 7565a7c   Add ask for user input
 	- eb9e99f   Add calculation for total fee
 	- a1f0f1d   Add Extension
+	- 9bd8c0a   Correction of Pseudocode
 
