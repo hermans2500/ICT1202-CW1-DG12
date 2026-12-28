@@ -83,4 +83,5 @@ Member Roles
 
 OUR EXTENSIONS 
 1. We added a thank you message at the end of the recipt
+2. We added the receipt number and date on the slip
 
