@@ -15,9 +15,9 @@
 int main(void)
 {
     int package, guests, decoration;
-    int package_price = 0, included_guests;
-    char *package_name;
-    int extra_guests = 0, extra_charge;
+    int package_price = 0, included_guests = 0;
+    char *package_name = " ";
+    int extra_guests = 0, extra_charge = 0;
     int decoration_charge = 0, total;
     int receipt_no = 1001, date = 27, month = 12, year = 2026;
     int extra_Guests, extra_Charge;
