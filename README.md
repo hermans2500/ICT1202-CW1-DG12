@@ -80,3 +80,7 @@ Member Roles
  11. MULINDWA MOSES MABIRIZI        -PROBLEM ANALYSIST
 
 12.  MUNYANGABE IVAN               - CODER
+
+OUR EXTENSIONS 
+1. We added a thank you message at the end of the recipt
+2. We added a calculation of extra charges 
