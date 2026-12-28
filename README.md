@@ -86,3 +86,6 @@ OUR EXTENSIONS
 2. We added the receipt number and date on the slip
 
 
+Program:
+The program calculates the venue package price, extra guest charge and decoration add-on.
+Gold includes decoration at no extra cost.
