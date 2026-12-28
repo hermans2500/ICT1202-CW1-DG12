@@ -1,0 +1,11 @@
+Name: TINDYEBWA TROPHIE COLLINS
+Reg. number: VU-BSF-2607-1878-DAY
+Role: TESTER AND DOCUMENTER
+What I produced:
+-Tested case 32B on programiz using test data from EXcel
+-Verified calculations; Bronze + 1 extra guest + decoration
+-Saved screenshot evidence of output: UGX 2,008,000
+-Wrote test documentation and README
+My main commits:
+-Upload test screenshot for case 32B
+-Upload test report README
