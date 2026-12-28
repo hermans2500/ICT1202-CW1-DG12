@@ -5,6 +5,7 @@ What I produced: I created the repository
                  I also created the initial folders where every group member is going to do their roles 
                  I organized and monitored the group activities
                  I added the final tag on the last commit
+                 I wrote in the README.md file 
                  I prepared the lasted zip
                  i zipped the final folders and shared it with all the group members 
 - 
