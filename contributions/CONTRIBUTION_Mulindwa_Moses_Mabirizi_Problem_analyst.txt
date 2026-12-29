@@ -1,0 +1,6 @@
+Name: MULINDWA MOSES MABIRIZI
+Registration number:VU-BSF-2607-3392-DAY
+Role: Problem Analyst
+What I produced: I analysed and wrote the rules for the package booking system.
+My main commits:6d40cfe8076d616d04b104440d523f2a60f1c29c
+-136fdadeb5dacc4700b8aab28837df68e2497f1a

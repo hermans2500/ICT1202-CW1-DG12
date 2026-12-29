@@ -26,4 +26,13 @@ Decoration status and decoration charge
 Total amount payable (in UGX)
 Rejection message and reason
 
-Note: All monetary amounts are calculated and displayed in Uganda Shillings (UGX).
+RULES
+All rates and limits must be stored as named constants.
+Package category value must be either 1(Bronze), 2(Silver) or 3(Gold). 
+Number of guests must never exceed 500.
+Decoration addon must either be 1 for yes or 0 for no. 
+Decoration addon fee must apply only to the bronze or silver packages. It is free for the gold package.
+All monetary amounts must be in UGX.
+All values used must be an int. 
+No receipt or total is printed if an error is found, only an error message stating the reason.
+
