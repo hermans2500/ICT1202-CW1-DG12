@@ -91,7 +91,7 @@ An unexpected extra charge was observed during initial testing because the extra
 
 Screenshots for all ten test cases have been saved in the tests folder. Each screenshot is named according to its test row, from row 0.png to Row 9.png.
 
-8. Conclusion
+7. Conclusion
    
 All ten test cases produced the expected results after the correction. The program performed as expected for the tested scenarios, including valid calculations and rejection of invalid inputs.
 
