@@ -1,9 +1,9 @@
-Name:
-Registration number:
-Role:
+Name:Wani Emmanuel Malish
+Registration number:VU-BSF-2607-3367-DAY
+Role:Tester
 What I produced:
-- 
+- i tested the work
 My main commits (short commit IDs):
-- 
+- 14e83db31e35f53cdfae30da5e01a66c6e116488
 
 Each member must create and commit their own completed contribution statement. Do not copy another member's statement.
