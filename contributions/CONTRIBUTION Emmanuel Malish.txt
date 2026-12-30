@@ -1,0 +1,9 @@
+Name:
+Registration number:
+Role:
+What I produced:
+- 
+My main commits (short commit IDs):
+- 
+
+Each member must create and commit their own completed contribution statement. Do not copy another member's statement.
