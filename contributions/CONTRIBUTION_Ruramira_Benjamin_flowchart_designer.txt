@@ -1,0 +1,10 @@
+Name: Ruramira Benjamin
+Reg. number: VU-BBC-2607-4026-DAY
+Role: Flowchart designer
+
+What I produced:
+ - The flowchart for the whole program 
+ - Changed the layout and figures of that flowchart
+
+My main commits :
+                88ccac2ba9e4c9689c8bf7d204faa8571153b27b
